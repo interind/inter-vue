@@ -1,18 +1,11 @@
 <template>
   <v-container>
-    <HelloWorld msg="Welcome to Your Vue.js App"/>
+    <layout-component msg="Welcome to Your Vue.js App"/>
   </v-container>
 </template>
 
-<script>
-import HelloWorld from './components/HelloWorld.vue';
-
-export default {
-  name: 'App',
-  components: {
-    HelloWorld
-  }
-};
+<script setup>
+import LayoutComponent from './components/Hello/LayoutComponent.vue';
 </script>
 
 <style>
