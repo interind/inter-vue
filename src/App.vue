@@ -5,7 +5,7 @@
 </template>
 
 <script setup>
-import LayoutComponent from './components/Hello/LayoutComponent.vue';
+import LayoutComponent from './components/Layout/LayoutComponent.vue';
 </script>
 
 <style>
