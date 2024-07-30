@@ -3,9 +3,3 @@
   flex-direction: column;
   gap: 50px;
 }
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 700px));
-  justify-content: space-around;
-  gap: 10px 20px;
-}
