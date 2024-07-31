@@ -113,8 +113,5 @@ import style from './LayoutComponent.module.scss';
   defineProps({
     msg: String
   });
-
-
-
 </script>
 

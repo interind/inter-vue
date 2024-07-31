@@ -1,5 +1,5 @@
 $white: #000;
-$red: #c00;
+$red: #e30016;
 
 .card {
   position: relative;
@@ -15,6 +15,7 @@ $red: #c00;
     width: 100%;
     border-radius: 10px;
     opacity: .9;
+    box-shadow: 0 24px 36px rgba(0, 0, 0, 0.11), 0 24px 46px;
   }
   &__hr {
     background: $red;

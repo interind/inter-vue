@@ -1,13 +1,19 @@
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px;
-
+  &__burger {
+    margin-right: 10px;
+  }
   &__burger, &__contacts {
     display: flex;
     align-items: center;
     gap: 10px;
+  }
+  &__logo {
+    display: flex;
+    margin-left: 10px;
+
+    &:hover {
+      opacity: .7;
+    }
   }
 }
 .open {
