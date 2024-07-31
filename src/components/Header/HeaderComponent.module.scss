@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+
+  &__burger, &__contacts {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+}
+.open {
+  visibility: hidden;
+  overflow: hidden;
+  opacity: 0;
+  width: 0;
+  transition: all .7s ease-in-out;
+}
+.close {
+  visibility: visible;
+  overflow: visible;
+  opacity: 1;
+  width: 100%;
+  transition: all 1s ease-in-out;
+}

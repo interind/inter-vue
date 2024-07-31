@@ -1,4 +1,5 @@
 <template>
+  <header-component />
   <nav>
     <router-link to="/">Home</router-link> |
     <router-link to="/cards">Cards</router-link> |
@@ -6,6 +7,12 @@
   </nav>
   <router-view/>
 </template>
+
+<script setup>
+import HeaderComponent from './components/Header/HeaderComponent.vue';
+
+</script>
+
 
 <style lang="scss">
 html {
