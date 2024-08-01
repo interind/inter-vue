@@ -1,5 +1,5 @@
 <template>
-      <div class="grid">
+    <div class="grid">
       <card-component
         v-for="(card, index) in cards"
         :key="index"

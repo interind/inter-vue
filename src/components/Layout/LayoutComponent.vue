@@ -109,7 +109,7 @@
 </template>
 
 <script setup>
-import style from './LayoutComponent.module.scss';
+  import style from './LayoutComponent.module.scss';
   defineProps({
     msg: String
   });
