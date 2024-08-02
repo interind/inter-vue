@@ -5,9 +5,10 @@
       <p>{{info.description}}</p>
     </div>
     <div
-      v-for="({link, description, title, id}) in info.products"
+      v-for="({link, description, title, id, color}) in info.products"
       :key="id"
       :class="`card item${id}`"
+      :data-color="color"
       @click="$router.push(`cards/#${link}`)"
     >
     <h2>{{ title }}</h2>
@@ -17,7 +18,8 @@
 </template>
 
 <script setup>
-  import info from '../../data/home';
+import info from '../../data/home';
+
 </script>
 
 <style lang="scss" scoped>
@@ -93,62 +95,70 @@
 
 
   .item1 {
-    grid-area: 1 / 1 / 3 / 3;
+    grid-column: 1/3;
+    grid-row: 1/3;
+  }
+
+  $colors: ( blue,  CornflowerBlue, blue,  CornflowerBlue, blue,  CornflowerBlue,  CornflowerBlue, CornflowerBlue, orange, orange, green);
+
+  @for $i from 2 through 11 {
+    .item#{$i} {
+      &.card:hover,
+      &.card:focus {
+        background: nth($colors, $i);
+
+      }
+    }
   }
 
   .item2 {
-    grid-area: 3 / 2 / 4 / 4;
-
-    &.card:hover,
-    &.card:focus {
-      background: #2b2bab;
-    }
+    grid-column: 3/5;
+    grid-row: 1/2;
   }
 
   .item3 {
-    grid-area: 4 / 1 / 5 / 4;
+    grid-column: 5/6;
+    grid-row: 1/2;
   }
 
   .item4 {
-    grid-area: 1 / 3 / 2 / 5;
+    grid-column: 3/4;
+    grid-row: 2/3;
   }
 
   .item5 {
-    grid-area: 2 / 4 / 3 / 3;
+    grid-column: 4/5;
+    grid-row: 2/3;
   }
 
   .item6 {
-    grid-area: 3 / 4 / 2 / 5;
+    grid-column: 5/6;
+    grid-row: 2/3;
   }
 
   .item7 {
-    grid-area: 3 / 4 / 5 / 5;
+    grid-column: 2/4;
+    grid-row: 3/4;
   }
 
   .item8 {
-    grid-area: 1 / 5 / 2 / 6;
-
-    &.card:hover,
-    &.card:focus {
-      background: #f57b51;
-    }
+    grid-column: 4/5;
+    grid-row: 3/5;
   }
 
   .item9 {
-    grid-area: 2 / 5 / 3 / 6;
+    grid-column: 5/6;
+    grid-row: 3/4;
   }
 
   .item10 {
-    grid-area: 3 / 5 / 4 / 6;
+    grid-column: 5/6;
+    grid-row: 4/5;
   }
 
   .item11 {
-    grid-area: 4 / 5 / 5 / 6;
-
-    &.card:hover,
-    &.card:focus {
-      background: #47cc00;
-    }
+    grid-column: 2/3;
+    grid-row: 4/5;
   }
 
   .content {
@@ -196,63 +206,64 @@
 @media only screen and (max-width: 1080px) {
   .grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-template-rows: repeat(6, 1fr);
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(8, 1fr);
     gap: 20px;
 
     .item1 {
-    grid-area: 1 / 5 / 2 / 1;
-  }
-
-  .item2 {
-    grid-area: 2 / 1 / 2 / 4;
-  }
-
-  .item3 {
-    grid-area: 2 / 4 / 3 / 5;
-  }
-
-  .item4 {
-    grid-area: 3 / 1 / 3 / 4;
-  }
-
-  .item5 {
-    grid-area: 6 / 3 / 5 / 6;
-  }
-
-  .item6 {
-    grid-area: 4 / 1 / 4 / 3;
-  }
-
-  .item7 {
-    grid-area: 3 / 4 / 5 / 5;
-  }
-
-  .item8 {
-    grid-area: 1 / 5 / 2 / 6;
-
-    &.card:hover,
-    &.card:focus {
-      background: #f57b51;
+      grid-column: 1/4;
+      grid-row: 1/3;
     }
-  }
 
-  .item9 {
-    grid-area: 2 / 5 / 3 / 6;
-  }
-
-  .item10 {
-    grid-area: 3 / 5 / 4 / 6;
-  }
-
-  .item11 {
-    grid-area: 4 / 5 / 5 / 6;
-
-    &.card:hover,
-    &.card:focus {
-      background: #00a8cc;
+    .item2 {
+      grid-column: 4/6;
+      grid-row: 1/2;
     }
-  }
+
+    .item3 {
+      grid-column: 4/5;
+      grid-row: 2/3;
+    }
+
+    .item4 {
+      grid-column: 5/6;
+      grid-row: 2/4;
+    }
+
+    .item5 {
+      grid-column: 2/5;
+      grid-row: 3/4;
+    }
+
+    .item6 {
+      grid-column:5/6;
+      grid-row: 4/5;
+    }
+
+    .item7 {
+      grid-column: 2/4;
+      grid-row: 4/5;
+    }
+
+    .item8 {
+      grid-column: 4/5;
+      grid-row: 4/5;
+    }
+
+    .item9 {
+      grid-column: 1/2;
+      grid-row: 5/6;
+    }
+
+    .item10 {
+      grid-column: 2/5;
+      grid-row: 5/6;
+    }
+
+    .item11 {
+      grid-column: 5/6;
+      grid-row: 5/6;
+    }
 
   }
 }
