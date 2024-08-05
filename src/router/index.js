@@ -1,6 +1,5 @@
 import { createRouter, createWebHashHistory } from 'vue-router';
 import CardsView from '@/views/CardsView.vue';
-import CardDetailView from '@/views/CardDetailView.vue';
 import GridHomePage from '@/components/GridHomePage/GridHomePage.vue';
 
 const routes = [
@@ -15,9 +14,9 @@ const routes = [
     component: CardsView
   },
   {
-    path: '/cards/:cardName',
+    path: '/cards/:id',
     name: 'cardID',
-    component: CardDetailView
+    component: CardsView
   },
   {
     path: '/about',

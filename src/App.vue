@@ -74,11 +74,12 @@ html {
 }
 .body {
   min-height: 100%;
-  background: -moz-linear-gradient(20deg, rgba(237,182,0,1) 0%, rgba(229,134,134,1) 50%, rgba(14,141,225,0.9685231041122269) 100%);
-  background: -webkit-linear-gradient(20deg, rgba(237,182,0,1) 0%, rgba(229,134,134,1) 50%, rgba(14,141,225,0.9685231041122269) 100%);
-  background: linear-gradient(20deg, rgba(237,182,0,1) 0%, rgba(229,134,134,1) 50%, rgba(14,141,225,0.9685231041122269) 100%);
+  background: rgb(255,255,255);
+  background: -moz-linear-gradient(162deg, rgba(255,255,255,1) 25%, rgba(194,27,67,1) 53%, rgba(255,46,0,1) 80%);
+  background: -webkit-linear-gradient(162deg, rgba(255,255,255,1) 25%, rgba(194,27,67,1) 53%, rgba(255,46,0,1) 80%);
+  background: linear-gradient(162deg, rgba(255,255,255,1) 25%, rgba(194,27,67,1) 53%, rgba(255,46,0,1) 80%);
+  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#ffffff",endColorstr="#ff2e00",GradientType=1);
   background-repeat: no-repeat;
-  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#edb600",endColorstr="#0e8de1",GradientType=1);
 }
 #app {
   font-family: Avenir, Helvetica, Arial, sans-serif;

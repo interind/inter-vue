@@ -17,7 +17,7 @@
         v-for="({title, href}, index) in card?.links"
         :key="`${title}${index}${card?.title}`"
         :class="styleCard.card__link"
-        :to="`/${href}/${title}`"
+        :to="`/${href}`"
         >
           {{ title }}
       </router-link>

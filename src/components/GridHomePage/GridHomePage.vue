@@ -5,11 +5,11 @@
       <p>{{info.description}}</p>
     </div>
     <div
-      v-for="({link, description, title, id, color}) in info.products"
+      v-for="({ description, title, id, color}) in info.products"
       :key="id"
       :class="`card item${id}`"
       :data-color="color"
-      @click="$router.push(`cards/#${link}`)"
+      @click="$router.push(`cards/${id}`)"
     >
     <h2>{{ title }}</h2>
     <p>{{ description }}</p>

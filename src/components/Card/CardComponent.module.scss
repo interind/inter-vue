@@ -3,8 +3,8 @@ $red: #e30016;
 
 .card {
   position: relative;
-  max-width: 660px;
-  min-height: 450px;
+  max-width: 400px;
+  min-height: 350px;
   padding: 30px 15px;
   &__content {
     display: flex;
@@ -39,7 +39,7 @@ $red: #e30016;
   }
   &__links {
     display: flex;
-    justify-content: space-around;
+    justify-content: flex-end;
     gap: 30px;
     padding: 0 10px;
     position: absolute;
@@ -53,8 +53,9 @@ $red: #e30016;
     justify-content: center;
     max-width: fit-content;
     min-width: 100px;
-    padding: 12px;
     min-height: 35px;
+    margin-right: 20px;
+    padding: 12px;
     font-weight: bold;
     letter-spacing: 4px;
     border-radius: 5px;
