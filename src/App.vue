@@ -1,70 +1,22 @@
 <template>
-  <v-layout>
+  <v-layout v-scroll="onScroll">
     <header-component />
-    <v-navigation-drawer
-      :expand-on-hover="false"
-      :rail="!$vuetify.display.mobile"
-      location="right"
-    >
-      <v-list
-        density="compact"
-        nav
-      >
-        <v-list-item
-          prepend-icon="mdi-view-dashboard"
-          title="Home"
-          value="home"
-          @click="$router.push('/')"
-        >
-          <v-tooltip
-            activator="parent"
-            location="start"
-          >
-            Главная
-          </v-tooltip>
-        </v-list-item>
-        <v-list-item
-          prepend-icon="mdi-sale"
-          class="text-red"
-          title="Cards"
-          value="cards"
-          @click="$router.push('/cards')"
-        >
-          <v-tooltip
-            activator="parent"
-            location="start"
-          >
-            Товары
-          </v-tooltip>
-        </v-list-item>
-        <v-list-item
-          prepend-icon="mdi-map"
-          title="About"
-          value="about"
-          @click="$router.push('/about')"
-        >
-          <v-tooltip
-            activator="parent"
-            location="start"
-          >
-            Прочие
-          </v-tooltip>
-        </v-list-item>
-      </v-list>
-    </v-navigation-drawer>
-    <v-bottom-navigation v-show="$vuetify.display.mobile" class="nav">
-      <router-link to="/">Home</router-link>
-      <router-link to="/cards">Cards</router-link>
-      <router-link to="/about">About</router-link>
-    </v-bottom-navigation>
     <v-main>
       <router-view/>
+      <to-back-button :is-show="offsetTop" />
     </v-main>
   </v-layout>
 </template>
 
 <script setup>
-  import HeaderComponent from './components/Header/HeaderComponent.vue';
+  import { ref } from "vue";
+  import HeaderComponent from '@/components/Header/HeaderComponent.vue';
+  import ToBackButton from "@/components/ToBackButton.vue";
+
+const offsetTop = ref(0);
+function onScroll(e) {
+  offsetTop.value = e.target?.scrollingElement?.scrollTop >= 100;
+}
 </script>
 
 

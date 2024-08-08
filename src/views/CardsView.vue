@@ -32,8 +32,7 @@ onBeforeMount(() => {
 watch(
   () => route.params.id,
   newId => {
-    console.log(newId);
-    productsCards.value = products.find(({ id }) => id === +route.params.id) || {};
+    productsCards.value = products.find(({ id }) => id === +newId) || {};
 
     if (!productsCards.value?.id) {
       router.push('/');
