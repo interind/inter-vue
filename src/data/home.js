@@ -1,20 +1,25 @@
+import egg from '@/assets/img/cards/egg_mini.jpg';
+import milk from '@/assets/img/cards/milk_mini.jpg';
+import milkLight from '@/assets/img/cards/milk.jpg';
+import potato from '@/assets/img/cards/potato_mini.jpg';
+
 const cards = [
-  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", links: [{title: "Купить", href: 'about'}]},
-  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", links: [{title: "Купить", href: 'about'}]},
-  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", links: [{title: "Купить", href: 'about'}]},
-  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", links: [{title: "Купить", href: 'about'}]},
-  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", links: [{title: "Купить", href: 'about'}]}
+  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]},
+  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]},
+  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]},
+  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]},
+  {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]}
 ];
 
 export default {
   title: 'ИнтерИндустрия',
-  description: 'Основана в 2006 году, входит в группу компаний по производству продуктов питания и пищевых ингридиентов.',
+  description: 'Начиная с 2006 года, входит в группу компаний по производству пищевых ингридиентов и продуктов питания.',
   products: [
     {
       id: 2,
       title: 'СОМ',
       description: 'Сухая обезжиренная смесь на основе натурального сухого молока и молочных компонентов.',
-      color: '#000',
+      img: milk,
       cards,
       link: ''
     },
@@ -22,15 +27,15 @@ export default {
       id: 3,
       title: 'СЦМ',
       description: 'Сухая жирная смесь на основе натурального сухого молока и молочных компонентов.',
-      color: 'blue',
+      img: milk,
       cards,
       link: ''
     },
     {
       id: 4,
-      title: 'ЗОМ',
-      description: 'Сухая обезжиренная смесь на основе натурального сухого молока, молочных и растительных компонентов.',
-      color: 'blue',
+      title: 'Яичный смесь',
+      description: 'Смесь на основе натурального яичного порошка.',
+      img: egg,
       cards,
       link: ''
     },
@@ -38,7 +43,7 @@ export default {
       id: 5,
       title: 'ЗСС',
       description: 'Сухая жирная смесь на основе натурального сухого молока, сухих сливок, молочных и растительных компонентов.',
-      color: 'blue',
+      img: milk,
       cards,
       link: ''
     },
@@ -46,7 +51,7 @@ export default {
       id: 6,
       title: 'Сыворотка сухая молочная',
       description: 'Сухая молочная или подсырная сыворотка',
-      color: 'blue',
+      img: milkLight,
       cards,
       link: ''
     },
@@ -54,7 +59,7 @@ export default {
       id: 7,
       title: 'Сыворотка сухая деминерализованная',
       description: 'Сухая молочная или подсырная сыворотка, деминерализованная(от 10 до 50%)',
-      color: 'blue',
+      img: milkLight,
       cards,
       link: ''
     },
@@ -62,15 +67,15 @@ export default {
       id: 8,
       title: 'Сухое обезжиренное молоко',
       description: 'Натуральное обезжиренное молоко, производства РФ',
-      color: 'blue',
+      img: milk,
       cards,
       link: ''
     },
     {
       id: 9,
-      title: 'Яичный смесь',
-      description: 'Смесь на основе натурального яичного порошка.',
-      color: 'orange',
+      title: 'ЗОМ',
+      description: 'Сухая обезжиренная смесь на основе натурального сухого молока, молочных и растительных компонентов.',
+      img: milk,
       cards,
       link: ''
     },
@@ -78,7 +83,7 @@ export default {
       id: 10,
       title: 'Яичный порошок',
       description: 'Сухой яичный меланж, производство РФ.',
-      color: 'orange',
+      img: egg,
       cards,
       link: ''
     },
@@ -86,7 +91,7 @@ export default {
       id: 11,
       title: 'Крахмал нативный',
       description: 'Смесь картофельного и кукурузного крахмала.',
-      color: 'green',
+      img: potato,
       cards,
       link: ''
     }

@@ -2,7 +2,7 @@
   <div :class="styleCard.card">
     <div
       :class="styleCard.card__content"
-      :style="{background: card?.color || '#fff'}"
+      :style="{background: card?.color || '#fff', backgroundImage: `url(${card?.img || ''})`}"
     >
       <h2 :class="styleCard.card__title">
         {{ card?.title || "" }}
