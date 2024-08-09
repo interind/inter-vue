@@ -1,8 +1,8 @@
 <template>
-  <v-layout v-scroll="onScroll">
+  <v-layout full-height v-scroll="onScroll">
     <header-component />
     <v-main>
-      <router-view/>
+      <router-view />
       <to-back-button :is-show="offsetTop" />
     </v-main>
   </v-layout>
@@ -15,6 +15,7 @@
 
 const offsetTop = ref(0);
 function onScroll(e) {
+  console.log(window.navigator.userAgent);
   offsetTop.value = e.target?.scrollingElement?.scrollTop >= 100;
 }
 </script>
