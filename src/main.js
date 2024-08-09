@@ -5,4 +5,4 @@ import 'vuetify/styles';
 import '@mdi/font/css/materialdesignicons.css';
 import router from './router';
 
-createApp(App).use(router).use(router).use(router).use(vuetify).mount('#app');
+createApp(App).use(router).use(vuetify).mount('#app');

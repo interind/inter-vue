@@ -13,9 +13,8 @@
   import HeaderComponent from '@/components/Header/HeaderComponent.vue';
   import ToBackButton from "@/components/ToBackButton.vue";
 
-const offsetTop = ref(0);
+const offsetTop = ref(false);
 function onScroll(e) {
-  console.log(window.navigator.userAgent);
   offsetTop.value = e.target?.scrollingElement?.scrollTop >= 100;
 }
 </script>
