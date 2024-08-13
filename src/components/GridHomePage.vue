@@ -1,17 +1,17 @@
 <template>
-  <section class="flex">
+  <section class="flex-home">
     <v-card
       class="title-card"
       max-width="350"
       :elevation="10"
       color="light-gray"
       :text="info.description"
-    >
-    </v-card>
-    <div class="grid">
+    />
+    <carousel-cards :list="info.carouselImages" />
+    <div class="grid-home">
       <v-card
         v-for="{ description, title, id, img } in info.products"
-        class="grid__card"
+        class="grid-home__card"
         color="light-gray"
         :key="id"
         :image="img"
@@ -35,13 +35,16 @@
 </template>
 
 <script setup>
+import CarouselCards from "@/components/CarouselCards.vue";
 import info from "@/data/home";
+
 </script>
 
 <style lang="scss" scoped>
-.flex {
+.flex-home {
   display: flex;
   flex-direction: column;
+  gap: 40px;
 }
 .title-card {
   min-width: 80%;
@@ -51,34 +54,34 @@ import info from "@/data/home";
     162deg,
     rgba(255, 255, 255, 1) 25%,
     rgb(241, 134, 159) 53%,
-    rgba(255, 46, 0, .7) 80%
+    rgba(255, 46, 0, 0.7) 80%
   );
   background: -webkit-linear-gradient(
     162deg,
     rgba(255, 255, 255, 1) 25%,
     rgb(241, 134, 159) 53%,
-    rgba(255, 46, 0, .7) 80%
+    rgba(255, 46, 0, 0.7) 80%
   );
   background: linear-gradient(
     162deg,
     rgba(255, 255, 255, 1) 25%,
     rgb(241, 134, 159) 53%,
-    rgba(255, 46, 0, .7) 80%
+    rgba(255, 46, 0, 0.7) 80%
   );
   text-align: center;
 }
 
-.grid {
-
+.grid-home {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  justify-items: center;
   align-items: stretch;
   grid-auto-rows: 1fr;
   gap: 50px;
   max-width: 1920px;
   width: 100%;
   margin: 0 auto;
-  padding: 20px;
+  padding: 0 20px;
 
   &__card,
   &__card:before,
@@ -86,8 +89,6 @@ import info from "@/data/home";
     position: relative;
     box-sizing: border-box;
   }
-
-
 
   &__card {
     padding: 10px;
@@ -133,15 +134,13 @@ import info from "@/data/home";
   @media screen and (min-width: 2500px) {
     & {
       min-height: auto;
-
     }
-
   }
 
-    /* --------- Card Animation ---------- */
+  /* --------- Card Animation ---------- */
   @media (hover: hover) {
     &__card {
-      opacity: 0.6;
+      opacity: 0.8;
       &:after {
         box-shadow: -20px 20px 12px 6px hsla(0, 0%, 0%, 0.2);
         opacity: 0;

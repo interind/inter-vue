@@ -11,9 +11,16 @@ const cards = [
   {title: "Название продукта", description: "Краткое описание продукта, минимальные характеристики", img: egg, links: [{title: "Купить", href: 'about'}]}
 ];
 
+const carouselImages = [
+  {link: egg, alt: 'яичный порошок'},
+  {link: milkLight, alt: 'сухое молоко'},
+  {link: potato, alt: 'крахмал'}
+];
+
 export default {
   title: 'ИнтерИндустрия',
   description: 'Начиная с 2006 года, входит в группу компаний по производству пищевых ингридиентов и продуктов питания.',
+  carouselImages,
   products: [
     {
       id: 2,
